@@ -22,7 +22,7 @@ Environment variables (set before running):
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import email
 import email.utils
